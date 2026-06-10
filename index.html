@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOOD PERFUME - عطور الفخامة والرقي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <span class="logo-text">MOOD</span>
+                        <span class="logo-subtitle">Perfume</span>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#collection">المجموعة</a></li>
+                        <li><a href="#about">عن الماركة</a></li>
+                        <li><a href="#contact">التواصل</a></li>
+                    </ul>
+                    <div class="nav-icons">
+                        <button class="icon-btn" onclick="toggleCart()">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </button>
+                        <button class="icon-btn" onclick="toggleMenu()">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">MOOD</h1>
+                <p class="hero-subtitle">كل عطر يعكس حالتك</p>
+                <p class="hero-description">اكتشف مجموعتنا الفاخرة من أرقى العطور المستوردة</p>
+                <button class="btn btn-primary" onclick="document.getElementById('collection').scrollIntoView({behavior: 'smooth'})">
+                    استكشف الآن
+                </button>
+            </div>
+            <div class="hero-image">
+                <div class="image-card">
+                    <img src="images/1000039398.jpg" alt="MOOD Perfume">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>جودة عالية</h3>
+                    <p>أفضل المكونات الطبيعية من حول العالم</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>طبيعي 100%</h3>
+                    <p>صيغ عطرية خالية من الكيماويات الضارة</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>الفخامة</h3>
+                    <p>تصميم زجاجات فاخر من أرقى الصناعات</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>معترف به</h3>
+                    <p>نال جوائز عالمية في صناعة العطور</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLECTION SECTION -->
+    <section class="collection" id="collection">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">مجموعتنا الحصرية</h2>
+                <p class="section-subtitle">تشكيلة مختارة من أرقى العطور العالمية</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" onclick="filterProducts('all')">الكل</button>
+                <button class="filter-btn" onclick="filterProducts('fresh')">طازج</button>
+                <button class="filter-btn" onclick="filterProducts('floral')">زهري</button>
+                <button class="filter-btn" onclick="filterProducts('woody')">خشبي</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- المنتجات ستُضاف بواسطة JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="images/1000039400.jpg" alt="عن الماركة">
+                </div>
+                <div class="about-content">
+                    <h2>عن MOOD PERFUME</h2>
+                    <p>منذ التأسيس، كنا نحمل رسالة واحدة: جعل العطور الفاخرة متاحة للجميع بدون تنازل عن الجودة.</p>
+                    <p>كل عطر في مجموعتنا يُختار بعناية فائقة، ويُصنع من أفضل المكونات الطبيعية، ويُعبّر عن شخصية فريدة.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h4>+50</h4>
+                            <p>عطر حصري</p>
+                        </div>
+                        <div class="stat">
+                            <h4>+100K</h4>
+                            <p>عميل راضي</p>
+                        </div>
+                        <div class="stat">
+                            <h4>15+</h4>
+                            <p>سنة خبرة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">آراء العملاء</h2>
+                <p class="section-subtitle">تجارب حقيقية من عملائنا الكرام</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"رائحة فاخرة جداً، استمرت طول اليوم. انصح الجميع بتجربتها!"</p>
+                    <div class="testimonial-author">
+                        <h4>فاطمة أحمد</h4>
+                        <p>الرياض</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"أفضل عطر عملت الحساب عليه. الجودة والرائحة خمسة نجوم!"</p>
+                    <div class="testimonial-author">
+                        <h4>محمد علي</h4>
+                        <p>جدة</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"الشحن سريع والتغليف فاخر جداً. تجربة رائعة من البداية للنهاية!"</p>
+                    <div class="testimonial-author">
+                        <h4>أميرة سعود</h4>
+                        <p>الدمام</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">تواصل معنا</h2>
+                <p class="section-subtitle">نحن هنا للإجابة على كل أسئلتك</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-box">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>العنوان</h3>
+                        <p>الرياض، المملكة العربية السعودية</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-phone"></i>
+                        <h3>الهاتف</h3>
+                        <p>+966 50 123 4567</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-envelope"></i>
+                        <h3>البريد الإلكتروني</h3>
+                        <p>info@moodperfume.com</p>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <input type="text" placeholder="اسمك" required>
+                    <input type="email" placeholder="بريدك الإلكتروني" required>
+                    <textarea placeholder="رسالتك" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">إرسال</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MOOD PERFUME</h3>
+                    <p>أرقى العطور الفاخرة لأرقى الأذواق</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>الروابط السريعة</h3>
+                    <ul>
+                        <li><a href="#collection">المجموعة</a></li>
+                        <li><a href="#about">عن الماركة</a></li>
+                        <li><a href="#contact">التواصل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>السياسات</h3>
+                    <ul>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">شروط الخدمة</a></li>
+                        <li><a href="#">الشحن والإرجاع</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>النشرة البريدية</h3>
+                    <p>اشترك للحصول على أحدث العروض</p>
+                    <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                        <input type="email" placeholder="بريدك" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MOOD PERFUME. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CART MODAL -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <button class="close-btn" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+            <h2>سلة التسوق</h2>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">السلة فارغة</p>
+            </div>
+            <div class="cart-total" id="cartTotal" style="display: none;">
+                <p>الإجمالي: <span id="totalPrice">0</span> ر.س</p>
+                <button class="btn btn-primary">إتمام الشراء</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div class="product-modal" id="productModal">
+        <div class="product-modal-content">
+            <button class="close-btn" onclick="closeProductModal()"><i class="fas fa-times"></i></button>
+            <div class="product-modal-wrapper">
+                <div class="product-modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="product-modal-info">
+                    <h2 id="modalName"></h2>
+                    <p id="modalCategory" class="product-category"></p>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(250 تقييم)</span>
+                    </div>
+                    <p id="modalDescription" class="product-full-description"></p>
+                    <div class="product-specs">
+                        <div class="spec">
+                            <span>التركيز</span>
+                            <strong id="modalConcentration"></strong>
+                        </div>
+                        <div class="spec">
+                            <span>مدة الاستمرار</span>
+                            <strong id="modalDuration"></strong>
+                        </div>
+                    </div>
+                    <div class="price-section">
+                        <span id="modalPrice" class="price"></span>
+                    </div>
+                    <div class="quantity-selector">
+                        <button onclick="decreaseQty()">-</button>
+                        <input type="number" id="quantity" value="1" min="1">
+                        <button onclick="increaseQty()">+</button>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart()">أضف إلى السلة</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
